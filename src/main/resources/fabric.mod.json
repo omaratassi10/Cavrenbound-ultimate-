@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cavernbound_ultimate",
+  "version": "${version}",
+  "name": "Cavernbound Ultimate",
+  "description": "A lightweight cave-survival adventure mod with selectable events and exploration commands.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.cavernbound.CavernboundMod"],
+    "client": ["dev.cavernbound.CavernboundClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
